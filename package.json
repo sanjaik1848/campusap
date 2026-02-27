@@ -1,0 +1,10 @@
+{
+  "name": "campus-a",
+  "private": true,
+  "scripts": {
+    "start": "npm start --prefix app",
+    "android": "npm run android --prefix app",
+    "ios": "npm run ios --prefix app",
+    "web": "npm run web --prefix app"
+  }
+}
